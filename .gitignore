@@ -23,3 +23,10 @@ logs/
 # Redundant intermediate baseline debug renders
 results/baseline_*_64spp.png
 results/baseline_*_nodenoise.png
+
+# Phase II external repo clones & temporary Vulkan render workspaces (provenance tracked in phase2/data/SOURCES.md)
+phase2/data/bolos/
+phase2/data/loki/
+phase2/dirB_emissive_spectral/glow_dirB/
+phase2/results/dirB/tmp_*/
+phase2/results/dirB/render_*.png

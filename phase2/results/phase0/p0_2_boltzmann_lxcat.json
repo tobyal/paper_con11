@@ -1,0 +1,160 @@
+{
+  "Argon": {
+    "pR": [
+      0.4,
+      0.8,
+      1.5,
+      2.5,
+      4.0
+    ],
+    "exp": [
+      7.8,
+      5.2,
+      3.5,
+      2.5,
+      1.9
+    ],
+    "bolos_0d": [
+      20.476102992374383,
+      14.77886394647319,
+      11.486580635169338,
+      9.583611124052075,
+      8.184222507219605
+    ],
+    "bolos_1d": [
+      20.77919674125983,
+      14.82426773734411,
+      11.412887937879725,
+      112.43691572983964,
+      110.38351436077487
+    ],
+    "bolos_converged": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "bolos_all_converged": false,
+    "bolos_0d_rel_err_pct": 237.80081581935494,
+    "bolos_1d_converged_rel_err_pct": NaN,
+    "bolos_1d_converged_mae": NaN,
+    "bolos_1d_converged_corr": NaN,
+    "phase1_base_1d": [
+      26.05665630898881,
+      21.920348682294353,
+      12.781415834025111,
+      17.46565262400622,
+      16.461187987639015
+    ],
+    "phase1_base_converged": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "phase1_base_converged_rel_err_pct": 480.1523208338577,
+    "phase1_base_converged_mae": 16.125961400732102
+  },
+  "Nitrogen": {
+    "pR": [
+      0.4,
+      0.8,
+      1.5,
+      2.5,
+      4.0
+    ],
+    "exp": [
+      38.0,
+      28.0,
+      22.0,
+      18.0,
+      15.0
+    ],
+    "bolos_0d": [
+      42.63384688426401,
+      34.67233451738139,
+      29.715280978212828,
+      26.699404394129207,
+      24.453183317350714
+    ],
+    "bolos_1d": [
+      42.68425790138573,
+      34.67293778202052,
+      29.809478929693597,
+      26.9584762102126,
+      25.013890681920458
+    ],
+    "bolos_converged": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "bolos_all_converged": false,
+    "bolos_0d_rel_err_pct": 36.48896111176794,
+    "bolos_1d_converged_rel_err_pct": NaN,
+    "bolos_1d_converged_mae": NaN,
+    "bolos_1d_converged_corr": NaN,
+    "phase1_base_1d": [
+      45.18085684795258,
+      38.51659107005324,
+      33.98074282046195,
+      31.38833394099963,
+      29.879016715975684
+    ],
+    "phase1_base_converged": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "phase1_base_converged_rel_err_pct": 56.897449043334504,
+    "phase1_base_converged_mae": 11.589108279088617
+  },
+  "Helium": {
+    "pR": [
+      0.4,
+      0.8,
+      1.5,
+      2.5,
+      4.0
+    ],
+    "exp": [
+      15.0,
+      10.5,
+      7.5,
+      5.5,
+      4.2
+    ],
+    "bolos_0d": [
+      16.698482910087815,
+      10.238070980863853,
+      7.07890754375337,
+      5.524495419703799,
+      4.551483894242146
+    ],
+    "bolos_1d": [
+      135.7142857136315,
+      135.7142857136315,
+      135.7142857136315,
+      135.7142857136315,
+      135.7142857136315
+    ],
+    "bolos_converged": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "bolos_all_converged": true,
+    "bolos_0d_rel_err_pct": 5.6492765973698145,
+    "bolos_1d_converged_rel_err_pct": 1841.125541116184,
+    "bolos_1d_converged_mae": 127.17428571363152,
+    "bolos_1d_converged_corr": NaN
+  }
+}
