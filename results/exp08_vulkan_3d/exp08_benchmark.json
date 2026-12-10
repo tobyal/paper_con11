@@ -1,0 +1,52 @@
+{
+  "presolve_ms": 217.15908870100975,
+  "resolution": [
+    960,
+    540
+  ],
+  "spp": 256,
+  "scenes": {
+    "tube_bank": {
+      "seed": {
+        "gpu_total_s": 1.1824611444026232,
+        "ms_per_spp": 4.618988845322747,
+        "mean_px": 2.736261574074074
+      },
+      "ours": {
+        "gpu_total_s": 1.2345636133104563,
+        "ms_per_spp": 4.82251411449397,
+        "mean_px": 3.740573559670782
+      },
+      "gpu_speedup": 0.9577968536039051,
+      "total_time_speedup_incl_presolve": 0.8145227341035849
+    },
+    "double_helix": {
+      "seed": {
+        "gpu_total_s": 1.4351503998041153,
+        "ms_per_spp": 5.606056249234825,
+        "mean_px": 34.777275591563786
+      },
+      "ours": {
+        "gpu_total_s": 1.6279515568166971,
+        "ms_per_spp": 6.359185768815223,
+        "mean_px": 40.58139531893004
+      },
+      "gpu_speedup": 0.881568246791332,
+      "total_time_speedup_incl_presolve": 0.7778126494963864
+    },
+    "siggraph": {
+      "seed": {
+        "gpu_total_s": 8.809443026781082,
+        "ms_per_spp": 34.4118868233636,
+        "mean_px": 102.94325745884774
+      },
+      "ours": {
+        "gpu_total_s": 1.0197568591684103,
+        "ms_per_spp": 3.9834252311266027,
+        "mean_px": 46.23801568930041
+      },
+      "gpu_speedup": 8.638768102001288,
+      "total_time_speedup_incl_presolve": 7.122103197032339
+    }
+  }
+}

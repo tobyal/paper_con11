@@ -1,0 +1,31 @@
+{
+  "bank_pressures_torr": [
+    0.005,
+    0.2,
+    2.0,
+    12.0,
+    35.0,
+    60.0
+  ],
+  "bank_thin_ms_per_spp": 88.91089617100079,
+  "bank_selfrev_ms_per_spp": 3.256537631386891,
+  "spectral_is_ablation_45Torr_64spp": {
+    "delta_line_pdf_psnr_db": 18.640349271931083,
+    "broadened_emergent_pdf_psnr_db": 19.771504811601567,
+    "mse_reduction_factor": 1.297524461079939,
+    "delta_ms_per_spp": 6.474580703070387,
+    "broad_ms_per_spp": 6.125770625658333
+  },
+  "scene_cri_floor_chroma_std_r_g": {
+    "LPS_0.005Torr": [
+      0.11329158525334812,
+      0.06515747309186898
+    ],
+    "HPS_45Torr": [
+      0.2924431704754337,
+      0.25990687549203734
+    ],
+    "chroma_diversity_gain_r": 2.5813317893068417,
+    "chroma_diversity_gain_g": 3.988903546421772
+  }
+}

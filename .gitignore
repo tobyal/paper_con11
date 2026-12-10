@@ -1,0 +1,25 @@
+# Python / Virtualenv / Cache
+env/
+__pycache__/
+*.py[cod]
+.cache/
+*.egg-info/
+
+# External Seed Paper repo clones & downloaded papers (reproducible via README instructions)
+code/
+docs/
+experiments/glow_ours/
+experiments/glow_pressure/
+experiments/glow_unified/
+experiments/glow_nixie3d/
+
+# Large intermediate binary arrays & logs
+*.npy
+*.npz
+*.log
+logs/
+*.pdf
+
+# Redundant intermediate baseline debug renders
+results/baseline_*_64spp.png
+results/baseline_*_nodenoise.png

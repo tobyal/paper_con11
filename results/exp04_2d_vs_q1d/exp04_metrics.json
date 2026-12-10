@@ -1,0 +1,34 @@
+{
+  "speedup_q1d_vs_2d": 33.5349877337575,
+  "runtime_2d_ref_s": 47.496437476947904,
+  "runtime_q1d_s": 1.4163248799741268,
+  "V_gap_2d_ref": 423.74421822694825,
+  "V_gap_q1d": 386.6902698029962,
+  "I_mA_2d_ref": 3.9714959627415727,
+  "I_mA_q1d": 4.283553855836244,
+  "ref2d_constriction_brightening_ratio": 5.248660982238104,
+  "Proposed_Q1D_VarArea_LMEA": {
+    "psnr_srgb_db": 13.308410768024642,
+    "mae_srgb": 0.1467621379705999,
+    "axial_corr": -0.039713806032912274,
+    "constriction_brightening_ratio": 0.11599765613264822
+  },
+  "Ablation_Uniform1D_LMEA": {
+    "psnr_srgb_db": 13.579326917565737,
+    "mae_srgb": 0.1520661857906561,
+    "axial_corr": -0.15742092782151895,
+    "constriction_brightening_ratio": 0.3747859492519119
+  },
+  "Ablation_VarArea_LFA": {
+    "psnr_srgb_db": 10.622115501034159,
+    "mae_srgb": 0.1881358004458317,
+    "axial_corr": -0.09656230907595498,
+    "constriction_brightening_ratio": 8.205855180722471
+  },
+  "Baseline_SeedPaper_CurveStep": {
+    "psnr_srgb_db": 10.119235992681144,
+    "mae_srgb": 0.2469835963141711,
+    "axial_corr": -0.01694736812691157,
+    "constriction_brightening_ratio": 0.3747524874898046
+  }
+}

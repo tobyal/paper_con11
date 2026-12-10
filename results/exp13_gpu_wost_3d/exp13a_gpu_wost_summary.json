@@ -1,0 +1,78 @@
+{
+  "gpu_device": "NVIDIA RTX A6000",
+  "fd_3d_time_s": 3.245748098939657,
+  "L_eff_fd_cm": 1.4807032586969489,
+  "ablation": {
+    "GPU_Naive_128": {
+      "num_walks": 128,
+      "use_cv": false,
+      "gpu_ms": 24.231262505054474,
+      "speedup_vs_exp11a_cpu": 3961.98918566353,
+      "vol_phi_mae": 0.06379372395658538,
+      "vol_phi_rmse": 0.08048381298736167,
+      "midplane_mae": 0.06597275286786618,
+      "grad_rel_mae_pct": 113.80256615862628,
+      "L_eff_cm": 1.0647777356769388,
+      "L_eff_fd_cm": 1.4807032586969489,
+      "L_eff_rel_err_pct": 28.089728348814024
+    },
+    "GPU_CV_128": {
+      "num_walks": 128,
+      "use_cv": true,
+      "gpu_ms": 20.214611664414406,
+      "speedup_vs_exp11a_cpu": 4749.237907399649,
+      "vol_phi_mae": 0.06360739849868702,
+      "vol_phi_rmse": 0.07982636853956748,
+      "midplane_mae": 0.06553268867188349,
+      "grad_rel_mae_pct": 43.483516782802035,
+      "L_eff_cm": 1.2920643263672913,
+      "L_eff_fd_cm": 1.4807032586969489,
+      "L_eff_rel_err_pct": 12.73982016461988
+    },
+    "GPU_Naive_1024": {
+      "num_walks": 1024,
+      "use_cv": false,
+      "gpu_ms": 150.59388801455498,
+      "speedup_vs_exp11a_cpu": 637.5026321833271,
+      "vol_phi_mae": 0.06112953814135803,
+      "vol_phi_rmse": 0.07347491633756624,
+      "midplane_mae": 0.06305165981318868,
+      "grad_rel_mae_pct": 42.73060035066799,
+      "L_eff_cm": 1.3670698834301522,
+      "L_eff_fd_cm": 1.4807032586969489,
+      "L_eff_rel_err_pct": 7.674284134877669
+    },
+    "GPU_CV_1024": {
+      "num_walks": 1024,
+      "use_cv": true,
+      "gpu_ms": 147.08946645259857,
+      "speedup_vs_exp11a_cpu": 652.691197509636,
+      "vol_phi_mae": 0.061263364127119975,
+      "vol_phi_rmse": 0.07348450089512615,
+      "midplane_mae": 0.06294771199556709,
+      "grad_rel_mae_pct": 25.264563071276896,
+      "L_eff_cm": 1.4638243096212005,
+      "L_eff_fd_cm": 1.4807032586969489,
+      "L_eff_rel_err_pct": 1.139927867154304
+    },
+    "GPU_CV_4096": {
+      "num_walks": 4096,
+      "use_cv": true,
+      "gpu_ms": 585.8812779188156,
+      "speedup_vs_exp11a_cpu": 163.86254966369327,
+      "vol_phi_mae": 0.06108171804319639,
+      "vol_phi_rmse": 0.07267289636647496,
+      "midplane_mae": 0.06288878103459683,
+      "grad_rel_mae_pct": 22.851350911853565,
+      "L_eff_cm": 1.5427418946025409,
+      "L_eff_fd_cm": 1.4807032586969489,
+      "L_eff_rel_err_pct": 4.189808831797091
+    }
+  },
+  "high_res_48x48x24": {
+    "num_pts": 40588,
+    "num_walks": 2048,
+    "gpu_ms": 362.2627221047878,
+    "L_eff_cm": 1.429633739182081
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nixie_3d_front": {
+    "gpu_s": 1.5251557063311338,
+    "ms_per_spp": 5.957639477855992,
+    "mean_px": 12.843949652777777
+  },
+  "nixie_3d_oblique": {
+    "gpu_s": 0.9109050817787647,
+    "ms_per_spp": 3.5582229756982997,
+    "mean_px": 8.737796223958334
+  },
+  "streetlight_cri_progression": {
+    "LPS_SOX_0.01T": {
+      "p_torr": 0.01,
+      "ms_per_spp": 4.833067032450344,
+      "floor_chroma_std_r": 0.12044164261920787,
+      "floor_chroma_std_g": 0.07338966021860505
+    },
+    "HPS_SON_15T": {
+      "p_torr": 15.0,
+      "ms_per_spp": 5.979093970381655,
+      "floor_chroma_std_r": 0.222261527675067,
+      "floor_chroma_std_g": 0.1899155719062816
+    },
+    "WhiteSON_40T": {
+      "p_torr": 40.0,
+      "ms_per_spp": 3.801992985245306,
+      "floor_chroma_std_r": 0.29572628468517737,
+      "floor_chroma_std_g": 0.26289717985904104
+    }
+  }
+}

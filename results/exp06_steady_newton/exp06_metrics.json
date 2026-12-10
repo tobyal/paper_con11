@@ -1,0 +1,52 @@
+{
+  "speedup_q1d_vs_2d_newton": 23.40610429516202,
+  "q1d_time_ms": 220.6061016768217,
+  "ref2d_time_s": 5.163529423996806,
+  "q1d_converged": true,
+  "ref2d_converged": true,
+  "V_gap_ref2d": 509.3590473201681,
+  "V_gap_q1d": 503.48029162119275,
+  "I_mA_ref2d": 3.2553412723319326,
+  "I_mA_q1d": 3.3043309031567274,
+  "ref2d_constriction_ratio": 8.701231641699605,
+  "Proposed_Q1D_VarArea": {
+    "psnr_db": 28.356894426513524,
+    "mae": 0.029841947304184685,
+    "axial_corr": 0.9990968887431709,
+    "constriction_ratio": 9.319861622527103
+  },
+  "Ablation_Uniform1D": {
+    "psnr_db": 10.922169926350039,
+    "mae": 0.23439775783987468,
+    "axial_corr": 0.16874463017923658,
+    "constriction_ratio": 0.36699378234728863
+  },
+  "Baseline_SeedPaper": {
+    "psnr_db": 9.263328837121964,
+    "mae": 0.2895471903201464,
+    "axial_corr": -0.14578440882058646,
+    "constriction_ratio": 0.37469984056504674
+  },
+  "Extra_Gases_Q1D_Newton": {
+    "Neon": {
+      "converged": true,
+      "iters": 27,
+      "time_ms": 279.5453146100044,
+      "residual": 3.3109401196800288e-12,
+      "V_gap": 479.6320240396633,
+      "I_mA": 1.4197331330028058,
+      "eps_con": 2.7582455880185055,
+      "eps_pc": 1.9284829081839288
+    },
+    "Argon": {
+      "converged": true,
+      "iters": 50,
+      "time_ms": 448.49009811878204,
+      "residual": 1.602381671658846e-10,
+      "V_gap": 336.54658626084665,
+      "I_mA": 3.028778447826278,
+      "eps_con": 2.7333775342499522,
+      "eps_pc": 2.2924635560016995
+    }
+  }
+}
