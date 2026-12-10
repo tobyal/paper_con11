@@ -30,3 +30,4 @@ phase2/data/loki/
 phase2/dirB_emissive_spectral/glow_dirB/
 phase2/results/dirB/tmp_*/
 phase2/results/dirB/render_*.png
+*.bin
