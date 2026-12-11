@@ -100,3 +100,31 @@ Starting from a quantitative diagnostic audit of the SIGGRAPH 2025 baseline (`Ex
    python experiments/exp13b_3d_nixie_and_hid_vulkan.py
    ```
    *(Note: Update `WORKDIR` at the top of each script if running outside `/mnt/sda/ubuntu/lkx/papers/paper_con11`.)*
+
+---
+
+## Phase II – Phase IV Open-Ended Research Progression (Independent Scientific Audit + 3 Research Directions)
+
+All Phase I history (`Exp 01`–`Exp 13B`, tag `phase1-baseline`) is preserved untouched above. Starting in Phase II, we conducted an independent **Claim–Evidence Scientific Audit** and expanded into **three independent research tracks** (`phase2/`, `phase3/`, `phase4/`):
+
+- **Phase II — Scientific Audit (`P0.1`–`P0.4`) & Initial Exploration (`Exp A1–A2`, `Exp B1–B2`, `Exp C1–C3`):**
+  - Claim–Evidence Audit: [`phase2/notes/CLAIM_EVIDENCE_AUDIT.md`](phase2/notes/CLAIM_EVIDENCE_AUDIT.md)
+  - Traceable External Scientific Data (IST-Lisbon LXCat + BOLOS + CIE 15:2004): [`phase2/data/SOURCES.md`](phase2/data/SOURCES.md)
+  - Literature Positioning (incl. SIGGRAPH Asia 2025 & SIGGRAPH 2026): [`phase2/notes/LITERATURE_PHASE2.md`](phase2/notes/LITERATURE_PHASE2.md)
+  - Phase II Overview: [`phase2/notes/PHASE2_OVERVIEW.md`](phase2/notes/PHASE2_OVERVIEW.md)
+- **Phase III — Deepening Across All Three Directions (`Exp C4–C5`, `Exp B3–B4`, `Exp A3–A4`):**
+  - Overview & Logs: [`phase3/notes/PHASE3_OVERVIEW.md`](phase3/notes/PHASE3_OVERVIEW.md) ([Dir C](phase3/notes/PHASE3_DIR_C_LOG.md) | [Dir B](phase3/notes/PHASE3_DIR_B_LOG.md) | [Dir A](phase3/notes/PHASE3_DIR_A_LOG.md))
+- **Phase IV — Capstone Experiments (`Exp C6`, `Exp B5`, `Exp A5`):**
+  - Overview & Logs: [`phase4/notes/PHASE4_OVERVIEW.md`](phase4/notes/PHASE4_OVERVIEW.md) ([Dir C](phase4/notes/PHASE4_DIR_C_LOG.md) | [Dir B](phase4/notes/PHASE4_DIR_B_LOG.md) | [Dir A](phase4/notes/PHASE4_DIR_A_LOG.md))
+
+### Capstone Highlights (`phase4/`)
+1. **Direction C — Unified $O(1)$-Register Joint Hessian-Trace Debiasing for Monte Carlo PDE Solvers (`Exp C1`–`C6`):**
+   - Verified on **TRUE 3D Mixed Dirichlet+Neumann Walk-on-Stars** (`wost3d_neumann_octant.slang`, RTX A6000, `0.0%` GPU overhead): empirical bias convergence improves from $O(N^{-1.00})$ to **$O(N^{-2.16\ldots-2.27})$** (`u^2||\nabla u||^2` bias `1,246x` lower at `N=1024`; `0.5||\nabla u||^2` hits noise floor at `N=64`).
+   - Verified on **3D Vector Elasticity** (`wos3d_elasticity_vm.slang`, `0.0%` GPU overhead): Strain Energy $W$ bias **`1,475x` lower** at `N=32`, 3D von Mises stress $\sigma_{\text{vM}}$ bias **`104x` lower** at `N=512`, with strictly lower pointwise RMSE at every budget and strict Pareto dominance under spatial reuse.
+2. **Direction B — Elenbaas-Heller Multi-Species Physics & 3D Parametric Chordal LUT Rendering (`Exp B1`–`B5`):**
+   - Self-consistent Elenbaas-Heller + full NIST `Na I + Hg I + Xe I` + blue continuum matches real measured CIE `HP1` (`Duv=+0.00099` vs `+0.00078`) and `HP2` (`CCT=2561 K` vs `2506 K`, `Duv=-0.00018` vs `+0.00071`, `TM-30 Rf=85.4` vs `82.3`, `cos=0.974`).
+   - Compact `400 KB` 3D Parametric Chordal LUT renders a 26-segment **3D curved S-bend + Y-branched variable-radius glass tube network** live on RTX A6000 Vulkan at **`29.61 dB`** vs Direct 16-Step GPU Ray-Marching (`+13.1 dB` vs Phase I) with **`11x` lower marginal RTE shading cost**.
+3. **Direction A — Vectorized Analytical Block-Jacobian Adaptive Hybrid 3D & Real LXCat Stepwise Kinetics (`Exp A1`–`A5`):**
+   - Monolithic Hybrid 2D-Sheath + Low-Rank Bulk closes Phase I's non-axisymmetric electrode gap (`30.7–32.6 dB`, `5.1–9.2x` faster, 12/12 `conv=True`).
+   - Exact Analytical Block-Jacobian (`5.63e-6` vs FD) cuts 3D Jacobian time **`~45x`** (`0.83 s` across 65 iters), cutting 3D Adaptive Hybrid to **`6.52 s`** (`2.1x` vs Analytical 3D, `8.8x` vs Phase III 3D).
+   - Zero-fit real IST-Lisbon `Ar_LXCat.txt` + BOLOS + $\text{Ar}(4s)$ stepwise ionization slashes Raizer Fig. 8.19 Argon error **`7.1x` (`178.9% -> 25.1%`)** and reproduces textbook cathode fall + low-field positive column (`E/p = 3.66 V/(cm·Torr)`) in 3D.
